@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="bar_chart_color">#42A5F5</color>
+    <color name="bar_chart_label_color">#424242</color>
+    <color name="primary">#42A5F5</color>
+    <color name="x_axis_color">#545454</color>
+
+    <color name="primary_blue">#1E88E5</color>
+    <!-- A slightly darker blue for text and icons -->
+    <color name="dark_blue_text">#2C3E50</color>
+    <!-- A light gray for backgrounds -->
+    <color name="light_gray_bg">#F0F2F5</color>
+    <!-- A subtle gray for secondary text and hints -->
+    <color name="secondary_gray_text">#7F8C8D</color>
+    <!-- A neutral gray for unchecked switches and other elements -->
+    <color name="neutral_gray">#BDC3C7</color>
+    <color name="design_default_color_error">#F44336</color>
+    <color name="design_default_color_secondary">#09B600</color>
+</resources>

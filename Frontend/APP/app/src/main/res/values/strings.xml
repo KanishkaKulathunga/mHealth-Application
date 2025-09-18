@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Health</string>
+
+    <string-array name="meal_types">
+        <item>any</item>
+        <item>breakfast</item>
+        <item>lunch</item>
+        <item>dinner</item>
+    </string-array>
+</resources>

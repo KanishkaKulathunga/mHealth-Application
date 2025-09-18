@@ -1,0 +1,6 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- State when the switch is checked -->
+    <item android:color="#B3E5FC" android:state_checked="true" />
+    <!-- Default state when the switch is unchecked -->
+    <item android:color="#F0F2F5" android:state_checked="false" />
+</selector>
